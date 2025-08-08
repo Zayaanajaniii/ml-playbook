@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models (keep out of Git)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# Reports binaries
+reports/*.png
+reports/*.pdf
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
